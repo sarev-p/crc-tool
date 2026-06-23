@@ -1,0 +1,17 @@
+[package]
+name = "crc-tool"
+version = "0.1.0"
+edition = "2021"
+authors = ["Paige Brooks"]
+license = "MIT"
+description = "Compute CRC-32 and Adler-32 checksums for files from the command line."
+
+[lib]
+name = "crc_tool"
+path = "src/lib.rs"
+
+[[bin]]
+name = "crc"
+path = "src/main.rs"
+
+[dependencies]
