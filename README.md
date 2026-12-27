@@ -12,6 +12,9 @@ algorithm name, then path.
 cargo run --quiet -- endpoints.json --algo crc32
 ```
 
+The default seed is 0 for crc32 and 1 for adler32, matching the canonical
+starting values; --seed overrides it in hexadecimal.
+
 Exit codes: 0 success, 1 unreadable input, 2 bad usage.
 
 Source: https://github.com/sarev-p/crc-tool
